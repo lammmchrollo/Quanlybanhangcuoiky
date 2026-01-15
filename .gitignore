@@ -1,0 +1,26 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+
+## .NET
+*.dll
+*.exe
+
+## Logs
+*.log
+
+## Database files
+*.mdf
+*.ldf
+
+## Others
+.env
